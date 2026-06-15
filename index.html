@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Lojas CEM — Há mais de 70 anos levando móveis, eletrodomésticos e eletrônicos para a sua casa. Visite a loja mais próxima de você!">
+  <meta name="robots" content="index, follow">
+  <title>Lojas CEM — Vem pra cá!</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="https://www.lojascem.com.br/site/wp-content/uploads/2016/09/logo-lojas-cem.png"
+    type="image/png">
+</head>
+
+<body>
+
+  <!-- ===== TOP ALERT BAR ===== -->
+  <div class="top-bar" id="top-bar">
+    <div class="top-bar-inner container">
+      <i class="fas fa-shield-halved"></i>
+      <span><strong>Atenção:</strong> As Lojas CEM <strong>não realizam vendas pela internet</strong>. Visite uma de
+        nossas lojas físicas.</span>
+    </div>
+    <button class="top-bar-close" id="close-top-bar" aria-label="Fechar alerta">
+      <i class="fas fa-times"></i>
+    </button>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="header-inner">
+      <!-- Logo -->
+      <a href="#" class="logo" aria-label="Lojas CEM - Início">
+        <img src="img/logo-lojas-cem.png" alt="Logo Lojas CEM" class="logo-img">
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="main-nav" id="main-nav" role="navigation" aria-label="Navegação principal">
+        <a href="#ofertas" class="nav-link active">Ofertas</a>
+
+        <div class="nav-dropdown">
+          <a href="#sobre" class="nav-link">Conheça <i class="fas fa-chevron-down"
+              style="font-size: 0.6rem; margin-left: 4px;"></i></a>
+          <div class="nav-dropdown-content">
+            <a href="#sobre" class="dropdown-link"><i class="fas fa-building"></i> Quem Somos</a>
+            <a href="#valores" class="dropdown-link"><i class="fas fa-clock-rotate-left"></i> Nossa História</a>
+            <a href="#valores" class="dropdown-link"><i class="fas fa-heart"></i> Responsabilidade Social</a>
+            <a href="#valores" class="dropdown-link"><i class="fas fa-leaf"></i> Sustentabilidade</a>
+            <a href="#transparencia" class="dropdown-link"><i class="fas fa-file-lines"></i> Relatório de
+              Transparência</a>
+          </div>
+        </div>
+
+        <a href="#lojas" class="nav-link">Encontre Lojas</a>
+        <a href="#pagamento" class="nav-link">Pagamento</a>
+        <a href="https://vagaslojascem.rhgestor.com.br/" class="nav-link" target="_blank">Trabalhe Conosco</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <!-- CTA Button -->
+      <div class="nav-cta">
+        <a href="#lojas" class="btn btn-primary">
+          <i class="fas fa-map-marker-alt"></i> Encontre uma Loja
+        </a>
+      </div>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay -->
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+
+  <!-- Mobile Nav -->
+  <nav class="mobile-nav" id="mobile-nav" role="navigation" aria-label="Menu móvel">
+    <a href="#ofertas" class="mobile-nav-link"><i class="fas fa-tag"></i> Ofertas</a>
+
+    <a href="#sobre" class="mobile-nav-link"><i class="fas fa-building"></i> Conheça as Lojas CEM</a>
+    <div class="mobile-sub-links">
+      <a href="#sobre">Quem Somos</a>
+      <a href="#valores">Nossa História</a>
+      <a href="#valores">Responsabilidade Social</a>
+      <a href="#valores">Sustentabilidade</a>
+      <a href="#transparencia">Relatório de Transparência</a>
+    </div>
+
+    <a href="#lojas" class="mobile-nav-link"><i class="fas fa-map-marker-alt"></i> Encontre a Loja</a>
+    <a href="#pagamento" class="mobile-nav-link"><i class="fas fa-credit-card"></i> Pagamento de Prestações</a>
+    <a href="https://vagaslojascem.rhgestor.com.br/" class="mobile-nav-link" target="_blank"><i
+        class="fas fa-briefcase"></i> Trabalhe Conosco</a>
+    <a href="#contato" class="mobile-nav-link"><i class="fas fa-envelope"></i> Contato</a>
+
+    <div style="margin-top: 2rem;">
+      <a href="#lojas" class="btn btn-primary" style="width: 100%; justify-content: center;">
+        <i class="fas fa-map-marker-alt"></i> Encontre uma Loja
+      </a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="img/hero-banner.png" alt="Sala de estar moderna com móveis e eletrodomésticos">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-particles" id="hero-particles"></div>
+
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-train"></i>
+        Desde 1952 — Tradição e confiança
+      </div>
+      <h1 class="hero-title">
+        Tudo para sua casa com a <span class="highlight">melhor condição</span>
+      </h1>
+      <p class="hero-description">
+        Há mais de 70 anos levando móveis, eletrodomésticos e eletrônicos para milhões de famílias brasileiras. Visite a
+        loja mais próxima!
+      </p>
+      <div class="hero-actions">
+        <button class="btn btn-primary btn-open-modal">
+          <i class="fas fa-fire"></i> Ver Ofertas
+        </button>
+        <a href="#lojas" class="btn btn-outline">
+          <i class="fas fa-map-marker-alt"></i> Encontrar Loja
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-number">300<span>+</span></div>
+          <div class="hero-stat-label">Lojas em todo Brasil</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number">70<span>+</span></div>
+          <div class="hero-stat-label">Anos de tradição</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number">10M<span>+</span></div>
+          <div class="hero-stat-label">Famílias atendidas</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- <div class="scroll-indicator">
+      <div class="mouse"></div>
+      <span>Role para baixo</span>
+    </div> -->
+  </section>
+
+  <!-- ===== SECURITY ALERT ===== -->
+  <section class="security-alert" id="security-alert">
+    <div class="container security-alert-inner">
+      <div class="security-alert-icon">
+        <i class="fas fa-exclamation-triangle"></i>
+      </div>
+      <div class="security-alert-text">
+        <strong><i class="fas fa-shield-halved"></i> Aviso Importante de Segurança</strong>
+        <p>As Lojas CEM <strong>não realizam vendas pela internet</strong>, não fazem sorteios de prêmios e não
+          autorizam terceiros a receber valores em seu nome. Desconfie de sites e perfis falsos. Compre sempre na loja
+          física!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CATEGORIES (OFERTAS) ===== -->
+  <section class="categories section-padding" id="ofertas">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="section-label">Nossas Categorias</div>
+        <h2 class="section-title">Confira nossas <span>ofertas</span></h2>
+        <p class="section-subtitle">Encontre tudo para sua casa com as melhores condições de pagamento. Visite uma de
+          nossas lojas!</p>
+      </div>
+
+      <div class="categories-grid">
+        <!-- Móveis -->
+        <div class="category-card animate-on-scroll animate-delay-1">
+          <div class="category-card-img">
+            <img src="img/category-moveis.png" alt="Móveis para seu lar" loading="lazy">
+          </div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-content">
+            <div class="category-icon">
+              <i class="fas fa-couch"></i>
+            </div>
+            <h3 class="category-card-title">Móveis</h3>
+            <p class="category-card-desc">Sofás, camas, guarda-roupas, mesas e muito mais para deixar sua casa linda.
+            </p>
+            <span class="category-card-arrow">
+              Visite a loja <i class="fas fa-arrow-right"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- Eletrodomésticos -->
+        <div class="category-card animate-on-scroll animate-delay-2">
+          <div class="category-card-img">
+            <img src="img/category-eletro.png" alt="Eletrodomésticos de qualidade" loading="lazy">
+          </div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-content">
+            <div class="category-icon">
+              <i class="fas fa-kitchen-set"></i>
+            </div>
+            <h3 class="category-card-title">Eletrodomésticos</h3>
+            <p class="category-card-desc">Geladeiras, fogões, lavadoras e os melhores aparelhos para sua cozinha.</p>
+            <span class="category-card-arrow">
+              Visite a loja <i class="fas fa-arrow-right"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- Eletrônicos -->
+        <div class="category-card animate-on-scroll animate-delay-3">
+          <div class="category-card-img">
+            <img src="img/category-eletronicos.png" alt="Eletrônicos modernos" loading="lazy">
+          </div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-content">
+            <div class="category-icon">
+              <i class="fas fa-tv"></i>
+            </div>
+            <h3 class="category-card-title">Eletrônicos</h3>
+            <p class="category-card-desc">Smart TVs, notebooks, smartphones e toda a tecnologia que você precisa.</p>
+            <span class="category-card-arrow">
+              Visite a loja <i class="fas fa-arrow-right"></i>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OFFERS CTA ===== -->
+  <section class="offers-cta section-padding" id="tabloide">
+    <div class="container offers-cta-inner">
+      <div class="offers-cta-content">
+        <div class="offers-cta-icon">
+          <i class="fas fa-percent"></i>
+        </div>
+        <h2 class="offers-cta-title">
+          Não perca nosso <span>Tabloide de Ofertas</span>
+        </h2>
+        <p class="offers-cta-text">
+          Confira as promoções imperdíveis da semana! Condições especiais de pagamento no carnê e no cartão. Visite uma
+          de nossas lojas agora mesmo.
+        </p>
+        <div class="offers-cta-actions">
+          <button class="btn btn-primary btn-open-modal">
+            <i class="fas fa-newspaper"></i> Ver Tabloide de Ofertas
+          </button>
+          <a href="#contato" class="btn btn-outline">
+            <i class="fas fa-phone"></i> Fale Conosco
+          </a>
+        </div>
+      </div>
+      <div class="offers-cta-visual animate-on-scroll">
+        <div class="offers-floating-card">
+          <i class="fas fa-newspaper"></i>
+          <h3>Tabloide Semanal</h3>
+          <p>Ofertas válidas exclusivamente nas lojas físicas. Consulte disponibilidade na loja mais próxima.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT / QUEM SOMOS ===== -->
+  <section class="about section-padding" id="sobre">
+    <div class="container about-grid">
+      <div class="about-image-wrapper animate-on-scroll">
+        <div class="about-image">
+          <img src="img/cem.jpg" alt="Loja CEM - fachada moderna" loading="lazy">
+        </div>
+        <div class="about-image-badge">
+          <span class="years">70+</span>
+          <span class="years-label">Anos</span>
+        </div>
+      </div>
+
+      <div class="about-content animate-on-scroll">
+        <div class="about-content-label">Quem Somos</div>
+        <h2 class="about-content-title">
+          Uma história de <span>tradição</span> e <span>confiança</span>
+        </h2>
+        <p class="about-content-text">
+          Fundada em 1952, as Lojas CEM são uma das maiores redes varejistas do Brasil, especializadas em móveis,
+          eletrodomésticos e eletrônicos. Com mais de 300 lojas espalhadas pelo país, mantemos nosso compromisso com
+          qualidade, preço justo e atendimento personalizado.
+        </p>
+
+        <div class="about-features">
+          <div class="about-feature">
+            <div class="about-feature-icon">
+              <i class="fas fa-handshake"></i>
+            </div>
+            <div class="about-feature-text">Atendimento Personalizado</div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">
+              <i class="fas fa-credit-card"></i>
+            </div>
+            <div class="about-feature-text">Carnê Próprio</div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">
+              <i class="fas fa-truck-fast"></i>
+            </div>
+            <div class="about-feature-text">Entrega Garantida</div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">
+              <i class="fas fa-award"></i>
+            </div>
+            <div class="about-feature-text">Qualidade Certificada</div>
+          </div>
+        </div>
+
+        <a href="#valores" class="btn btn-secondary">
+          <i class="fas fa-arrow-right"></i> Conheça Nossa História
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VALUES / MISSÃO ===== -->
+  <section class="values section-padding" id="valores">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="section-label">Nossos Valores</div>
+        <h2 class="section-title">O que nos <span>move</span></h2>
+        <p class="section-subtitle">Há mais de 70 anos construindo uma relação de confiança com milhões de famílias
+          brasileiras.</p>
+      </div>
+
+      <div class="values-grid">
+        <div class="value-card animate-on-scroll animate-delay-1">
+          <div class="value-card-icon">
+            <i class="fas fa-bullseye"></i>
+          </div>
+          <h3 class="value-card-title">Missão</h3>
+          <p class="value-card-text">Oferecer as melhores condições em produtos para o lar, garantindo satisfação e
+            confiança aos nossos clientes.</p>
+        </div>
+
+        <div class="value-card animate-on-scroll animate-delay-2">
+          <div class="value-card-icon">
+            <i class="fas fa-eye"></i>
+          </div>
+          <h3 class="value-card-title">Visão</h3>
+          <p class="value-card-text">Ser a rede varejista mais querida do Brasil, referência em atendimento e
+            compromisso com a comunidade.</p>
+        </div>
+
+        <div class="value-card animate-on-scroll animate-delay-3">
+          <div class="value-card-icon">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <h3 class="value-card-title">Sustentabilidade</h3>
+          <p class="value-card-text">Investimos em práticas sustentáveis em nosso Centro de Distribuição, com uso
+            responsável de recursos naturais.</p>
+        </div>
+
+        <div class="value-card animate-on-scroll animate-delay-4">
+          <div class="value-card-icon">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h3 class="value-card-title">Responsabilidade Social</h3>
+          <p class="value-card-text">Comprometidos com o desenvolvimento das comunidades onde atuamos, gerando empregos
+            e oportunidades.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STORE LOCATOR ===== -->
+  <section class="store-locator section-padding" id="lojas">
+    <div class="container store-locator-grid">
+      <div class="store-locator-content animate-on-scroll">
+        <div class="section-label" style="justify-content: flex-start;">Encontre a Loja</div>
+        <h2>A loja CEM mais próxima <span>de você</span></h2>
+        <p>Com mais de 300 lojas em diversos estados, sempre tem uma Loja CEM pertinho de você. Selecione seu estado e
+          encontre a unidade mais próxima.</p>
+
+        <div class="state-selector">
+          <label for="state-select">Selecione seu estado:</label>
+          <select id="state-select">
+            <option value="">Escolha um estado...</option>
+            <option value="SP">São Paulo</option>
+            <option value="MG">Minas Gerais</option>
+            <option value="RJ">Rio de Janeiro</option>
+            <option value="PR">Paraná</option>
+            <option value="MS">Mato Grosso do Sul</option>
+            <option value="GO">Goiás</option>
+          </select>
+        </div>
+
+        <div class="store-info-cards">
+          <div class="store-info-card">
+            <i class="fas fa-store"></i>
+            <h4>300+</h4>
+            <p>Lojas Físicas</p>
+          </div>
+          <div class="store-info-card">
+            <i class="fas fa-map-marked-alt"></i>
+            <h4>6</h4>
+            <p>Estados Atendidos</p>
+          </div>
+          <div class="store-info-card">
+            <i class="fas fa-users"></i>
+            <h4>15mil+</h4>
+            <p>Colaboradores</p>
+          </div>
+          <div class="store-info-card">
+            <i class="fas fa-star"></i>
+            <h4>4.5</h4>
+            <p>Avaliação Média</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="store-locator-map animate-on-scroll">
+        <img src="img/cem.jpg" alt="Encontre a loja CEM mais próxima" loading="lazy">
+        <div class="map-overlay-card">
+          <i class="fas fa-location-dot"></i>
+          <div class="map-text">
+            <h4>Visite uma Loja CEM</h4>
+            <p>Atendimento presencial personalizado com as melhores condições.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PAYMENT ===== -->
+  <section class="payment section-padding" id="pagamento">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="section-label">Pagamento de Prestações</div>
+        <h2 class="section-title">Pague suas <span>prestações</span> com facilidade</h2>
+        <p class="section-subtitle">Não consegue ir até a loja? Realize o pagamento por transferência bancária de forma
+          rápida e segura.</p>
+      </div>
+
+      <div class="payment-card animate-on-scroll">
+        <div class="payment-content">
+          <h2>Como pagar <span>por transferência</span></h2>
+          <p>Se você não pode comparecer à loja física para pagar seu carnê, utilize a opção de transferência bancária
+            seguindo os passos abaixo:</p>
+
+          <div class="payment-steps">
+            <div class="payment-step">
+              <div class="payment-step-number">1</div>
+              <div class="payment-step-text">
+                <h4>Acesse seu banco</h4>
+                <p>Entre no aplicativo ou internet banking do seu banco.</p>
+              </div>
+            </div>
+            <div class="payment-step">
+              <div class="payment-step-number">2</div>
+              <div class="payment-step-text">
+                <h4>Dados da transferência</h4>
+                <p>Utilize os dados bancários informados no seu carnê de pagamento.</p>
+              </div>
+            </div>
+            <div class="payment-step">
+              <div class="payment-step-number">3</div>
+              <div class="payment-step-text">
+                <h4>Confirme o valor</h4>
+                <p>Verifique o valor da parcela e realize a transferência.</p>
+              </div>
+            </div>
+            <div class="payment-step">
+              <div class="payment-step-number">4</div>
+              <div class="payment-step-text">
+                <h4>Guarde o comprovante</h4>
+                <p>Salve o comprovante para seus registros pessoais.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="payment-visual">
+          <div class="payment-icon-grid">
+            <div class="payment-icon-card">
+              <i class="fas fa-building-columns"></i>
+              <span>Banco</span>
+            </div>
+            <div class="payment-icon-card">
+              <i class="fas fa-mobile-screen-button"></i>
+              <span>App</span>
+            </div>
+            <div class="payment-icon-card">
+              <i class="fas fa-pix" style="font-weight: 900;">PIX</i>
+              <span>Pix</span>
+            </div>
+            <div class="payment-icon-card">
+              <i class="fas fa-receipt"></i>
+              <span>Carnê</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CAREERS ===== -->
+  <section class="careers section-padding" id="carreiras">
+    <div class="container careers-inner">
+      <div class="careers-content animate-on-scroll">
+        <div class="section-label" style="justify-content: flex-start; color: var(--orange-light);">Trabalhe Conosco
+        </div>
+        <h2>Faça parte do <span>time CEM</span></h2>
+        <p>Estamos sempre em busca de pessoas talentosas e comprometidas. As Lojas CEM oferecem um ambiente de trabalho
+          acolhedor, com oportunidades de crescimento profissional e benefícios competitivos.</p>
+
+        <div class="careers-perks">
+          <div class="careers-perk">
+            <i class="fas fa-check-circle"></i>
+            <span>Plano de carreira</span>
+          </div>
+          <div class="careers-perk">
+            <i class="fas fa-check-circle"></i>
+            <span>Benefícios completos</span>
+          </div>
+          <div class="careers-perk">
+            <i class="fas fa-check-circle"></i>
+            <span>Ambiente acolhedor</span>
+          </div>
+          <div class="careers-perk">
+            <i class="fas fa-check-circle"></i>
+            <span>Capacitação contínua</span>
+          </div>
+          <div class="careers-perk">
+            <i class="fas fa-check-circle"></i>
+            <span>Reconhecimento</span>
+          </div>
+          <div class="careers-perk">
+            <i class="fas fa-check-circle"></i>
+            <span>Crescimento profissional</span>
+          </div>
+        </div>
+
+        <a href="https://vagaslojascem.rhgestor.com.br/" class="btn btn-primary" target="_blank">
+          <i class="fas fa-paper-plane"></i> Envie seu Currículo
+        </a>
+      </div>
+
+      <div class="careers-visual animate-on-scroll">
+        <div class="careers-stats-card">
+          <h3>Lojas CEM em Números</h3>
+          <div class="careers-stat-item">
+            <div class="careers-stat-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <div class="careers-stat-info">
+              <h4>15.000+</h4>
+              <p>Colaboradores</p>
+            </div>
+          </div>
+          <div class="careers-stat-item">
+            <div class="careers-stat-icon">
+              <i class="fas fa-store"></i>
+            </div>
+            <div class="careers-stat-info">
+              <h4>300+</h4>
+              <p>Lojas em todo o Brasil</p>
+            </div>
+          </div>
+          <div class="careers-stat-item">
+            <div class="careers-stat-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="careers-stat-info">
+              <h4>70+</h4>
+              <p>Anos de história</p>
+            </div>
+          </div>
+          <div class="careers-stat-item">
+            <div class="careers-stat-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="careers-stat-info">
+              <h4>1.200+</h4>
+              <p>Treinamentos por ano</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section-padding" id="contato">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="section-label">Fale Conosco</div>
+        <h2 class="section-title">Entre em <span>contato</span></h2>
+        <p class="section-subtitle">Dúvidas, sugestões ou reclamações? Estamos aqui para ajudar você.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info animate-on-scroll">
+          <h2>Nossos <span>canais</span> de atendimento</h2>
+          <p>Escolha o canal que preferir para falar com a gente. Nossa equipe está pronta para atender você com todo o
+            cuidado que merece.</p>
+
+          <div class="contact-channels">
+            <div class="contact-channel">
+              <div class="contact-channel-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-channel-text">
+                <h4>SAC - Atendimento ao Cliente</h4>
+                <p>Central de atendimento disponível em horário comercial.</p>
+              </div>
+            </div>
+
+            <div class="contact-channel">
+              <div class="contact-channel-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-channel-text">
+                <h4>E-mail</h4>
+                <p>Envie sua mensagem e responderemos em até 48h.</p>
+              </div>
+            </div>
+
+            <div class="contact-channel">
+              <div class="contact-channel-icon">
+                <i class="fas fa-store"></i>
+              </div>
+              <div class="contact-channel-text">
+                <h4>Presencialmente</h4>
+                <p>Visite a loja mais próxima para atendimento personalizado.</p>
+              </div>
+            </div>
+
+            <div class="contact-channel">
+              <div class="contact-channel-icon">
+                <i class="fab fa-whatsapp"></i>
+              </div>
+              <div class="contact-channel-text">
+                <h4>WhatsApp</h4>
+                <p>Atendimento rápido direto pelo seu celular.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card animate-on-scroll">
+          <h3><i class="fas fa-paper-plane" style="color: var(--orange-primary); margin-right: 8px;"></i> Envie sua
+            mensagem</h3>
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Nome completo</label>
+                <input type="text" id="contact-name" placeholder="Seu nome" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">E-mail</label>
+                <input type="email" id="contact-email" placeholder="seu@email.com" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-phone">Telefone</label>
+                <input type="tel" id="contact-phone" placeholder="(00) 00000-0000">
+              </div>
+              <div class="form-group">
+                <label for="contact-subject">Assunto</label>
+                <select id="contact-subject">
+                  <option value="">Selecione...</option>
+                  <option value="duvida">Dúvida</option>
+                  <option value="sugestao">Sugestão</option>
+                  <option value="reclamacao">Reclamação</option>
+                  <option value="elogio">Elogio</option>
+                  <option value="trabalhe">Trabalhe Conosco</option>
+                  <option value="outro">Outro</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Mensagem</label>
+              <textarea id="contact-message" placeholder="Escreva sua mensagem aqui..." rows="5" required></textarea>
+            </div>
+            <div class="form-submit">
+              <button type="submit" class="btn btn-primary">
+                <i class="fas fa-paper-plane"></i> Enviar Mensagem
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRANSPARENCY ===== -->
+  <section class="transparency section-padding" id="transparencia">
+    <div class="container">
+      <div class="transparency-card animate-on-scroll">
+        <i class="fas fa-file-shield"></i>
+        <h2>Relatório de <span>Transparência</span></h2>
+        <p>As Lojas CEM mantêm o compromisso com a transparência e a ética em todos os aspectos de sua operação. Acesse
+          nossos relatórios semestrais.</p>
+        <div class="transparency-links">
+          <a href="#" class="transparency-link">
+            <i class="fas fa-download"></i> 1º Semestre 2025
+          </a>
+          <a href="#" class="transparency-link">
+            <i class="fas fa-download"></i> 2º Semestre 2024
+          </a>
+          <a href="#" class="transparency-link">
+            <i class="fas fa-download"></i> 1º Semestre 2024
+          </a>
+          <a href="#" class="transparency-link">
+            <i class="fas fa-download"></i> 2º Semestre 2023
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SITEMAP ===== -->
+  <section class="sitemap section-padding" id="mapa-do-site">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="section-label">Mapa do Site</div>
+        <h2 class="section-title">Navegue pelo <span>site</span></h2>
+      </div>
+
+      <div class="sitemap-grid animate-on-scroll">
+        <div class="sitemap-col">
+          <h4>Institucional</h4>
+          <a href="#sobre"><i class="fas fa-chevron-right"></i> Quem Somos</a>
+          <a href="#valores"><i class="fas fa-chevron-right"></i> Nossa História</a>
+          <a href="#valores"><i class="fas fa-chevron-right"></i> Missão, Visão e Valores</a>
+          <a href="#valores"><i class="fas fa-chevron-right"></i> Sustentabilidade</a>
+          <a href="#valores"><i class="fas fa-chevron-right"></i> Responsabilidade Social</a>
+        </div>
+        <div class="sitemap-col">
+          <h4>Serviços</h4>
+          <a href="#ofertas"><i class="fas fa-chevron-right"></i> Ofertas</a>
+          <a href="#lojas"><i class="fas fa-chevron-right"></i> Encontre a Loja</a>
+          <a href="#pagamento"><i class="fas fa-chevron-right"></i> Pagamento de Prestações</a>
+          <a href="#transparencia"><i class="fas fa-chevron-right"></i> Relatório de Transparência</a>
+        </div>
+        <div class="sitemap-col">
+          <h4>Categorias</h4>
+          <a href="#ofertas"><i class="fas fa-chevron-right"></i> Móveis</a>
+          <a href="#ofertas"><i class="fas fa-chevron-right"></i> Eletrodomésticos</a>
+          <a href="#ofertas"><i class="fas fa-chevron-right"></i> Eletrônicos</a>
+          <a href="#ofertas"><i class="fas fa-chevron-right"></i> Colchões</a>
+        </div>
+        <div class="sitemap-col">
+          <h4>Atendimento</h4>
+          <a href="#contato"><i class="fas fa-chevron-right"></i> Fale Conosco</a>
+          <a href="https://vagaslojascem.rhgestor.com.br/" target="_blank"><i class="fas fa-chevron-right"></i> Trabalhe
+            Conosco</a>
+          <a href="#contato"><i class="fas fa-chevron-right"></i> SAC</a>
+          <a href="#contato"><i class="fas fa-chevron-right"></i> Ouvidoria</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <img src="img/logo-lojas-cem.png" alt="Logo Lojas CEM" class="logo-img">
+          </a>
+          <p>Há mais de 70 anos levando os melhores móveis, eletrodomésticos e eletrônicos para a sua casa. Vem pra cá!
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Institucional</h4>
+          <a href="#sobre">Quem Somos</a>
+          <a href="#valores">Nossa História</a>
+          <a href="#valores">Sustentabilidade</a>
+          <a href="#transparencia">Transparência</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Serviços</h4>
+          <a href="#ofertas">Ofertas</a>
+          <a href="#lojas">Encontre a Loja</a>
+          <a href="#pagamento">Pagar Prestações</a>
+          <a href="https://vagaslojascem.rhgestor.com.br/" target="_blank">Trabalhe Conosco</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Atendimento</h4>
+          <a href="#contato">Fale Conosco</a>
+          <a href="#contato">SAC</a>
+          <a href="#contato">Ouvidoria</a>
+          <a href="#mapa-do-site">Mapa do Site</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Lojas CEM S.A. — Todos os direitos reservados. CNPJ: 45.242.914/0001-05</p>
+        <div class="footer-bottom-links">
+          <a href="#">Política de Privacidade</a>
+          <a href="#">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scroll-top" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Modal Tabloide -->
+  <div class="modal-overlay" id="tabloide-modal">
+    <div class="modal-container">
+      <button class="modal-close" id="modal-close" aria-label="Fechar Modal"><i class="fas fa-times"></i></button>
+
+      <div class="modal-header">
+        <i class="fas fa-newspaper modal-icon"></i>
+        <h2>Tabloide de <span>Ofertas</span></h2>
+        <p>Selecione a sua região para conferir as ofertas exclusivas das Lojas CEM mais próximas de você.</p>
+      </div>
+
+      <div class="modal-body">
+        <div class="region-grid">
+          <a href="https://www.lojascem.com.br/site/tabloide/" target="_blank" class="region-card">
+            <div class="region-icon">SP</div>
+            <div class="region-info">
+              <h3>São Paulo</h3>
+              <p>Capital, Litoral e Interior</p>
+            </div>
+            <i class="fas fa-chevron-right arrow"></i>
+          </a>
+
+          <a href="https://www.lojascem.com.br/site/tabloide/" target="_blank" class="region-card">
+            <div class="region-icon">MG</div>
+            <div class="region-info">
+              <h3>Minas Gerais</h3>
+              <p>Sul de Minas, Triângulo e Zona da Mata</p>
+            </div>
+            <i class="fas fa-chevron-right arrow"></i>
+          </a>
+
+          <a href="https://www.lojascem.com.br/site/tabloide/" target="_blank" class="region-card">
+            <div class="region-icon">RJ</div>
+            <div class="region-info">
+              <h3>Rio de Janeiro</h3>
+              <p>Capital e Interior</p>
+            </div>
+            <i class="fas fa-chevron-right arrow"></i>
+          </a>
+
+          <a href="https://www.lojascem.com.br/site/tabloide/" target="_blank" class="region-card">
+            <div class="region-icon">PR</div>
+            <div class="region-info">
+              <h3>Paraná</h3>
+              <p>Curitiba e Interior</p>
+            </div>
+            <i class="fas fa-chevron-right arrow"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <p><i class="fas fa-shield-alt"></i> Ofertas válidas exclusivamente nas lojas físicas Lojas CEM. Não vendemos
+          pela internet.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+
+</html>
